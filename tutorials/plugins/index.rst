@@ -9,3 +9,4 @@ Plugins
 
    editor/index
    running_code_in_the_editor
+   beehave/index
